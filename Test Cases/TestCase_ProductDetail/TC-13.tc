@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see detail product samsung galaxy s6</description>
+   <name>TC-13</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a0888359-d401-4ee6-a9ac-4679a21ae479</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User cancel login</description>
+   <name>TC-07</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6759a573-49d7-41b3-82a8-017a20366d79</testCaseGuid>
+</TestCaseEntity>

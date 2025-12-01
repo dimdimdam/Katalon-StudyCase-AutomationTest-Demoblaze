@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User send message</description>
+   <name>TC-22</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>78ba0e9b-2bb3-4e11-b1d4-e52529798f54</testCaseGuid>
+</TestCaseEntity>

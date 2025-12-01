@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User checkout product HTC One M9</description>
+   <name>TC-29</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0a4ba3f0-d300-4214-abdf-ec8a17cc3994</testCaseGuid>
+</TestCaseEntity>

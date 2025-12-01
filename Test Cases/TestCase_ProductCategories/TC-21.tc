@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see detail product Apple monitor 24 via category monitors</description>
+   <name>TC-21</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ffc8d2e0-0ec5-46bb-9fba-364ee916e4fa</testCaseGuid>
+</TestCaseEntity>

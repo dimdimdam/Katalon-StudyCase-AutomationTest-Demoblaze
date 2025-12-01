@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User success login</description>
+   <name>TC-04</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9707777f-8fe9-49b1-a822-156c5456fa2d</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User Checkout with empty data order</description>
+   <name>TC-31</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9a56bb58-e145-415f-a43c-cb477502f38f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User login with wrong password</description>
+   <name>TC-05</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>11b7f0f4-bdf9-47c7-90ca-83395696b373</testCaseGuid>
+</TestCaseEntity>

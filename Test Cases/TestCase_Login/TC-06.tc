@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User login with unregistered account</description>
+   <name>TC-06</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b46ae68-6642-4f75-abba-3d08fb315923</testCaseGuid>
+</TestCaseEntity>

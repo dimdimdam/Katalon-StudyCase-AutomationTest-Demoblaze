@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User cancel send message</description>
+   <name>TC-23</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cf3a27b6-d743-4c5c-b3e1-225ed158189d</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see category monitors</description>
+   <name>TC-20</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7b1e7470-c7f4-45f5-a8c3-bab75b9d3d83</testCaseGuid>
+</TestCaseEntity>

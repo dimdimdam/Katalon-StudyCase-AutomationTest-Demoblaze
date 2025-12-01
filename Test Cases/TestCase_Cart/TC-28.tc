@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User delete product on cart</description>
+   <name>TC-28</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cf88859b-386f-4e4d-bf29-8328d4feb50f</testCaseGuid>
+</TestCaseEntity>

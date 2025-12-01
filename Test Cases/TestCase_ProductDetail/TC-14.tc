@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see detail product Sony Vaio i5</description>
+   <name>TC-14</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>86b1956c-7d54-4ea7-a898-0a73a42e5067</testCaseGuid>
+</TestCaseEntity>

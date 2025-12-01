@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see about us</description>
+   <name>TC-24</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ca3f961f-b5be-42b3-a4d1-4ee71e2a715c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see detail product Macbook Air</description>
+   <name>TC-15</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>80e6dadc-15a5-48c7-adaa-1539471e103e</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see category phones</description>
+   <name>TC-16</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b251ac60-b5ab-42ae-ac3a-68278afd04c1</testCaseGuid>
+</TestCaseEntity>

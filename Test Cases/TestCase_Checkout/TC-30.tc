@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User cancel checkout</description>
+   <name>TC-30</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d32ad105-a67c-4e38-bb48-4e6e0009c624</testCaseGuid>
+</TestCaseEntity>

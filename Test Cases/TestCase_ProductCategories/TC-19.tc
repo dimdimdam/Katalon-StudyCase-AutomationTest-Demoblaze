@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see detail product MacBook air via category laptops</description>
+   <name>TC-19</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>abf60dae-c2c0-44ff-96fc-69d92fa73b88</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User add to cart product Nokia lumia 1520</description>
+   <name>TC-27</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94a44eba-a143-4bf3-95dc-9ba56d2dbdf0</testCaseGuid>
+</TestCaseEntity>

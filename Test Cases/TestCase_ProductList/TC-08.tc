@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User see slide image 2</description>
+   <name>TC-08</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cab0a181-77fd-4cff-be34-b9ba39c71c58</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User register with registered account</description>
+   <name>TC-02</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed9643c0-7b70-4f62-a00c-44cdf279d377</testCaseGuid>
+</TestCaseEntity>
